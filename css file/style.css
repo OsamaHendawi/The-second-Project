@@ -145,7 +145,7 @@ a {
 }
 
 .hero .container .hero-info h2 {
-    color: rgb(188, 146, 47);
+    color: rgb(237, 184, 60);
     font-size: 30;
     margin-bottom: 15px
 }
@@ -164,20 +164,24 @@ a {
         text-align: center;
         font-weight: 800;
         font-family: cairo;
-        color: #000;
-
+        color: #bebebe;
+        
     }
-
+    
     .hero .container .hero-info h2 {
+        color: #2d17d7;
         font-family: cairo;
-        font-size: 20px;
+        font-size: 25px;
+        font-weight: 700;
         text-align: center;
     }
-
+    
     .hero .container .hero-info .hero-p {
+        color: #000000;
         width: 100%;
         text-align: center;
-        font-size: 16px;
+        font-size: 18px;
+        font-weight: 600;
         line-height: 1.7;
     }
 }
